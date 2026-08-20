@@ -83,13 +83,120 @@
 #     else:
 #         tier = "basic"
 #     print(f"{name}: {tier} ({balance} ETB)")
-bill=float(input("insert the total bill"))
-tip_rate=float(input("what is the tip percentage you wanna give")) 
-numberOfFriends=int(input("what is the number of friend?"))
 
-tip= bill*(tip_rate/100)
-totalBill= bill+ tip
-per_person= totalBill/numberOfFriends
+# for n in range(1,4):
+#     if n==2:
+#         break
+#     print(n)
 
-print(f"total bill including the tip is: ETB {totalBill}")
-print(f"bill per person is: ETB{per_person}")
+# for n in range(1,4):
+#     if n==2:
+#         continue
+#     print(n)
+
+# def myfunction(name):
+#     print(f"hi {name}")
+# myfunction("almaz")
+
+# def rate_tax(price, rate=0.15):
+#     return price+ price*rate
+# print(rate_tax(100))
+
+# def evenOrOdd(num):
+#     if num%2==0:
+#         return "the number is even"
+#     else:
+#         return "the nunmber is odd"
+
+# print(evenOrOdd(10))
+# print(evenOrOdd(15))
+
+
+# totals=[]
+
+# for p in [100, 250,400]:
+#     totals.append(p*1.15)
+# print(totals)
+
+# cities= ["Addis Ababa", "Adama", "hawassa", "Bahirdar", "Mekelle"]
+
+# print(cities[0])
+# print(cities[-1])
+# print(cities[2])
+# print(cities[0:3])
+# print(len(cities))
+
+# for city in cities:
+#     if city == "hawassa":
+#         print(city)
+
+
+
+# shopping=[ "bread", "milk", "eggs"]
+# shopping.append("coffee")
+# print(shopping)
+
+# shopping.insert(1,"sugar")
+# print(shopping)
+
+# shopping.remove("milk")
+# print(shopping)
+
+# shopping.sort()
+# print(shopping)
+
+# print(shopping)
+
+
+# set and dictionary
+
+# customers={
+#     "name": "almaz",
+#     "balance": 1500,
+#     "city": "addis ababa"
+# }
+
+# print(customers["name"])
+# print(customers["balance"])
+
+# customers["color"]="green"
+
+# print(customers)
+
+# a={1,2,3,4,5,6,7,8,9}
+# b={7,8,9,0,1,2}
+# print(a|b)
+# print(a&b)
+# print(a-b)
+
+# numbers =[1,2,2,3,4,4,5,5]
+# x = set(numbers)
+# print(x)
+
+# a={"abebe", "sara","dawit"}
+# b={"dawit","hanna", "sara"}
+
+# all_students=a.union(b)
+# print(all_students)
+
+# both_students=a.intersection(b)
+# print(both_students)
+
+# a_only=a.difference(b)
+# print(a_only)
+
+# b_only=b.difference(a)
+# print(b_only)
+
+# hanna_fav_food={"shiro","doro","tibis", "burgur"}
+# eyuel_fav_food={"burgur","pizza", "tibs","kolo"}
+
+# thier_fav_food= hanna_fav_food.union(eyuel_fav_food)
+# print(thier_fav_food)
+
+# common_fav_food=hanna_fav_food.intersection(eyuel_fav_food)
+# print(common_fav_food)
+
+# difference= hanna_fav_food.difference(eyuel_fav_food)
+# print(difference)
+
